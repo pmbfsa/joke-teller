@@ -10,8 +10,16 @@
   <body>
     <main>
       <div class="container">
-        <button id="button">Tell me a joke!</button>
-        <audio id="audio" controls></audio>
+        <!-- BUTTON -->
+        <button type="button" id="button">Tell me a joke!</button>
+        <!-- LANGUAGE -->
+        <select name="language" id="language" class="language">
+          <option value="en" select>English</option>
+          <option value="es">Español</option>
+          <option value="de">Deutsch</option>
+        </select>
+        <!-- AUDIO -->
+        <audio id="audio" controls hidden></audio>
       </div>
     </main>
   </body>
