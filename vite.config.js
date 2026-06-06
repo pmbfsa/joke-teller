@@ -5,7 +5,7 @@ export default defineConfig({
   base: './',
   plugins: [
     sitemap({
-      hostname: 'https://example.com',
+      hostname: 'https://pmbfsa.github.io/joke-teller/',
       outDir: 'docs',
     }),
   ],

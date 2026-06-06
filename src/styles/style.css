@@ -26,7 +26,7 @@ main {
   justify-content: center;
   gap: 2rem;
 
-  background: url('./robot.gif');
+  background: url('/src/assets/robot.gif');
   background-size: contain;
   background-position: left center;
   background-repeat: no-repeat;
@@ -42,7 +42,7 @@ button {
   font-size: 2rem;
 
   color: #fff;
-  background-color: #ff3482;
+  background-color: #db2a6e;
 
   border: none;
   border-radius: 0.5rem;
@@ -71,7 +71,7 @@ button:disabled {
   font-size: 2rem;
 
   color: #fff;
-  background-color: #ff3482;
+  background-color: #db2a6e;
 
   border: none;
   border-radius: 0.5rem;
